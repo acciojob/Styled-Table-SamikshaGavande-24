@@ -1,1 +1,32 @@
 /* your code */
+*{
+	box-sizing: border-box;
+}
+
+table{
+	width:90%;
+	margin: 50px;
+	border-collapse: collapse;
+	border-radius: 12px;
+	overflow: hidden;
+}
+
+th {
+    background-color: #24618c;
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+
+td {
+    padding: 10px;
+    color: #444;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #dddddd;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: white;
+}
